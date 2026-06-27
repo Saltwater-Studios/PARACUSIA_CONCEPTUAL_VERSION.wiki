@@ -4,22 +4,29 @@ Here lies the different explanations for settings within the game:
 
 ### Shadowmap quality: 32768 (half-res, upscaled)
 
- MAX/SCREENSHOT - Recommended for those with a very high-end device who has
+MAX/SCREENSHOT - Recommended for those with a very high-end device who has
 the shadow distance high, and/or wants the absolute best quality, and/or those 
 who want screenshots. Generally _not_ recommended for proper gameplay.
+
+- _Performance Hit:_ **Very extreme** (At max resolution--without any other setting turned up--I experienced about an 86% decrease in my FPS. From about 730 FPS, down to about 100 FPS.)
 
 ### Shadowmap quality: 16384 (half-res, upscaled)
 
 Very High - Recommended for those who have a very high-end device and want the 
 best quality they can get (and/or have a high shadow distance), while also balancing FPS, or people who want screenshots.
 
+- _Performance Hit:_  **Very high** (At max resolution--without any other setting turned up--I experienced about a 38% decrease in FPS. From about 720 FPS to approximately 450 FPS.)
+
 ### Shadowmap quality: 8192 (half-res, upscaled)
 
 High - Recommended for those with a high-end device/have shadow distance at medium, or those who want screenshots.
 
+- _Performance Hit:_  **Moderate/High** (At max resolution--without any other setting turned up--I experienced about a 17% decrease in FPS. From about 720 FPS to approximately 600 FPS)
+
 ### Shadowmap quality: 4096 (half-res, upscaled)
 
 Medium - Recommended for those with okay computers, and/or have the shadow distance at low or medium.
+
 
 ### Shadowmap quality: 2048 (half-res, upscaled)
 
