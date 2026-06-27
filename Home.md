@@ -2,4 +2,4 @@
 
 
 
-Much will be left a mystery, I am intentionally withholding information. I believe that withholding info will benefit the game, and your experience while playing it.
+Much will be left a mystery; I am intentionally withholding information. I believe that withholding info will benefit the game, and your experience while playing it.
