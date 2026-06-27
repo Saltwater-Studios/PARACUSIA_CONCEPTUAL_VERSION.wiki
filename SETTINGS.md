@@ -27,10 +27,12 @@ High - Recommended for those with a high-end device/have shadow distance at medi
 
 Medium - Recommended for those with okay computers, and/or have the shadow distance at low or medium.
 
+- _Performance Hit:_  **Mild/Moderate** (At max resolution--without any other setting turned up--I experienced about an 8% decrease in FPS. From about 720 FPS to approximately 670 FPS)
 
 ### Shadowmap quality: 2048 (half-res, upscaled)
 
 Low - Recommended for those with okay/lower-end computers, and/or those that have the shadow distance low. 
+
 
 ### Shadowmap quality: 1024 (half-res, upscaled)
 
